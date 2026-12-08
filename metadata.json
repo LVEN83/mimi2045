@@ -1,0 +1,7 @@
+{
+  "name": "MIMI 2045",
+  "description": "MIMI 2045 - Cyberpunk Action Platformer Game",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
